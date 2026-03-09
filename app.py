@@ -12,7 +12,7 @@ st.set_page_config(page_title="Interacción de Agentes IA", page_icon="🤖", la
 # La API key se obtiene desde Streamlit Secrets o desde la variable de entorno
 API_KEY = st.secrets.get("OPENAI_API_KEY", os.getenv("OPENAI_API_KEY", ""))
 
-st.title("🤖 Sistemas Multi Aagentes - Equipo 4: Agentes de Inteligencia Artificial")
+st.title("🤖 Sistemas Multi Aagentes")
 st.markdown("Configura los agentes, lanza un tema y supervisa la interacción.")
 
 # Inicializar variables de memoria en la sesión de Streamlit
